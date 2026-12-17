@@ -372,3 +372,84 @@
         Zahlungen des Staates, für die keine direkte Gegenleistung
         erbracht wird, zum Beispiel Kindergeld, Wohngeld oder die
         Grundsicherung.
+
+# ── Erwerbsstatus ──────────────────────────────────────────
+
+- begriff: Erwerbsfähigkeit
+  erklaerung: >
+    Erwerbsfähig ist, wer gesundheitlich in der Lage ist, unter den
+    üblichen Bedingungen des Arbeitsmarktes mindestens drei Stunden
+    täglich zu arbeiten. Diese Grenze ist im Sozialgesetzbuch festgelegt
+    und entscheidet zum Beispiel darüber, ob jemand Grundsicherung für
+    Arbeitsuchende oder Sozialhilfe erhält.
+  unterbegriffe:
+    - begriff: Erwerbsfähiges Alter
+      erklaerung: >
+        In der Statistik meist die Altersgruppe von 15 bis 64 Jahren. Sie
+        umfasst alle, die vom Alter her typischerweise arbeiten können,
+        unabhängig davon, ob sie es tatsächlich tun.
+
+- begriff: Erwerbsunfähigkeit
+  erklaerung: >
+    Erwerbsunfähig ist, wer wegen Krankheit oder Behinderung auf absehbare
+    Zeit nicht oder nur sehr eingeschränkt arbeiten kann. In der
+    gesetzlichen Rentenversicherung heißt das seit 2001 offiziell
+    Erwerbsminderung. Betroffene können eine Erwerbsminderungsrente
+    erhalten.
+  unterbegriffe:
+    - begriff: Volle Erwerbsminderung
+      erklaerung: >
+        Die Person kann weniger als drei Stunden täglich arbeiten.
+    - begriff: Teilweise Erwerbsminderung
+      erklaerung: >
+        Die Person kann mindestens drei, aber weniger als sechs Stunden
+        täglich arbeiten.
+
+- begriff: Erwerbspersonen
+  erklaerung: >
+    Erwerbspersonen sind alle Menschen, die arbeiten oder Arbeit suchen.
+    Sie setzen sich aus den Erwerbstätigen und den Erwerbslosen zusammen
+    und bilden das Arbeitskräfteangebot einer Volkswirtschaft. Alle
+    anderen zählen zu den Nichterwerbspersonen.
+
+- begriff: Erwerbstätige
+  erklaerung: >
+    Erwerbstätig ist, wer gegen Bezahlung arbeitet, und zwar nach
+    internationaler Definition schon ab einer Stunde pro Woche. Dazu
+    gehören Angestellte, Arbeiter, Beamte, Selbstständige, Minijobber und
+    Auszubildende.
+
+- begriff: Erwerbslose
+  erklaerung: >
+    Erwerbslos ist nach der Definition der Internationalen
+    Arbeitsorganisation (ILO), wer keine Arbeit hat, in den letzten vier
+    Wochen aktiv nach Arbeit gesucht hat und innerhalb von zwei Wochen
+    eine Stelle antreten könnte. Die Zahl unterscheidet sich von den
+    registrierten Arbeitslosen der Bundesagentur für Arbeit, weil dort
+    andere Regeln gelten.
+
+- begriff: Erwerbssuchende
+  erklaerung: >
+    Erwerbssuchend ist, wer eine bezahlte Arbeit sucht. Dazu zählen die
+    Erwerbslosen, aber auch Erwerbstätige, die eine andere oder eine
+    zusätzliche Stelle suchen. Bei der Bundesagentur für Arbeit heißen
+    sie Arbeitsuchende.
+
+- begriff: Nichterwerbspersonen
+  erklaerung: >
+    Nichterwerbspersonen sind Menschen, die weder arbeiten noch Arbeit
+    suchen, zum Beispiel Schülerinnen und Schüler, Studierende,
+    Rentnerinnen und Rentner oder Menschen, die sich ausschließlich um
+    Haushalt und Familie kümmern.
+  unterbegriffe:
+    - begriff: Stille Reserve
+      erklaerung: >
+        Menschen, die eigentlich arbeiten würden, aber nicht aktiv suchen,
+        etwa weil sie sich keine Chancen ausrechnen. Sie tauchen in der
+        Arbeitslosenstatistik nicht auf.
+
+- begriff: Erwerbsquote
+  erklaerung: >
+    Die Erwerbsquote ist der Anteil der Erwerbspersonen an der
+    Bevölkerung im erwerbsfähigen Alter. Sie zeigt, wie viele Menschen
+    dem Arbeitsmarkt zur Verfügung stehen.
