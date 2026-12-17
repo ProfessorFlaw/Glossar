@@ -129,7 +129,7 @@
 
   function zeigeBegriff(e, anker) {
     alphabetZeichnen(new Set(begriffe.map((x) => buchstabe(x.begriff))));
-    document.title = e.begriff + " – Glossar";
+    document.title = e.begriff + " – Begriffssammlung des WiPo-Profils";
     inhalt.innerHTML = `
       <a class="zurueck" href="#/">← Alle Begriffe</a>
       <article class="eintrag">
@@ -160,7 +160,7 @@
     if (e) {
       zeigeBegriff(e, teile[1]);
     } else {
-      document.title = "Glossar";
+      document.title = "Begriffssammlung des WiPo-Profils";
       zeigeListe();
     }
   }
@@ -169,7 +169,7 @@
     if (location.hash && location.hash !== "#/") {
       history.replaceState(null, "", "#/");
     }
-    document.title = "Glossar";
+    document.title = "Begriffssammlung des WiPo-Profils";
     zeigeListe();
   });
 

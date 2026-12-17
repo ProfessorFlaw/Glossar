@@ -1,4 +1,4 @@
-# Glossar
+# Begriffssammlung des WiPo-Profils
 
 Fachbegriffe einfach erklärt. Die Website liest alle Einträge aus der Datei
 [`begriffe.yaml`](begriffe.yaml) und wird über GitHub Pages veröffentlicht.
