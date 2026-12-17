@@ -36,3 +36,339 @@
     Eine Rezession ist ein deutlicher Rückgang der Wirtschaftsleistung.
     Als Faustregel gilt ein Land als in der Rezession, wenn das
     Bruttoinlandsprodukt in zwei aufeinanderfolgenden Quartalen schrumpft.
+
+# ── Wirtschaft ─────────────────────────────────────────────
+
+- begriff: Bruttoinlandsprodukt
+  erklaerung: >
+    Das Bruttoinlandsprodukt (BIP) ist der Wert aller Waren und
+    Dienstleistungen, die innerhalb eines Jahres in einem Land hergestellt
+    werden, abzüglich der dafür verbrauchten Vorleistungen. Es ist die
+    wichtigste Kennzahl für die Wirtschaftsleistung eines Landes.
+  unterbegriffe:
+    - begriff: Nominales BIP
+      erklaerung: >
+        Das BIP zu den jeweils aktuellen Preisen. Es steigt auch dann,
+        wenn nur die Preise steigen, aber nicht mehr produziert wird.
+    - begriff: Reales BIP
+      erklaerung: >
+        Das um Preisveränderungen bereinigte BIP. Es zeigt, ob tatsächlich
+        mehr produziert wurde, und ist deshalb Grundlage für das
+        Wirtschaftswachstum.
+    - begriff: BIP pro Kopf
+      erklaerung: >
+        Das BIP geteilt durch die Zahl der Einwohner. Es macht Länder
+        unterschiedlicher Größe vergleichbar, sagt aber nichts über die
+        Verteilung des Wohlstands aus.
+
+- begriff: Wirtschaftswachstum
+  erklaerung: >
+    Wirtschaftswachstum ist die Zunahme des realen Bruttoinlandsprodukts
+    gegenüber dem Vorjahr, meist in Prozent angegeben. Es gilt als
+    Voraussetzung für steigende Einkommen und Beschäftigung, wird aber
+    auch wegen seiner ökologischen Folgen kritisch diskutiert.
+
+- begriff: Inflation
+  erklaerung: >
+    Inflation ist ein anhaltender Anstieg des allgemeinen Preisniveaus.
+    Dadurch sinkt die Kaufkraft des Geldes: Für denselben Betrag bekommt
+    man weniger Waren und Dienstleistungen. Gemessen wird sie in
+    Deutschland meist mit dem Verbraucherpreisindex.
+  unterbegriffe:
+    - begriff: Nachfrageinflation
+      erklaerung: >
+        Die Preise steigen, weil die gesamtwirtschaftliche Nachfrage größer
+        ist als das Angebot, zum Beispiel in einem Boom.
+    - begriff: Angebotsinflation
+      erklaerung: >
+        Die Preise steigen, weil die Kosten der Unternehmen steigen, etwa
+        für Energie, Rohstoffe oder Löhne, und diese an die Kunden
+        weitergegeben werden.
+    - begriff: Warenkorb
+      erklaerung: >
+        Eine feste Auswahl typischer Güter und Dienstleistungen eines
+        Durchschnittshaushalts. Die Preisentwicklung dieses Warenkorbs
+        ergibt den Verbraucherpreisindex.
+
+- begriff: Deflation
+  erklaerung: >
+    Deflation ist ein anhaltender Rückgang des allgemeinen Preisniveaus.
+    Was zunächst positiv klingt, ist gefährlich: Verbraucher und
+    Unternehmen schieben Käufe und Investitionen auf, weil es später
+    billiger wird. Das kann die Wirtschaft in eine Abwärtsspirale führen.
+
+- begriff: Stagflation
+  erklaerung: >
+    Stagflation bezeichnet eine Lage, in der die Wirtschaft stagniert oder
+    schrumpft und gleichzeitig eine hohe Inflation herrscht. Sie ist für
+    die Wirtschaftspolitik besonders schwierig, weil Maßnahmen gegen das
+    eine Problem das andere oft verschärfen.
+
+- begriff: Arbeitslosigkeit
+  erklaerung: >
+    Arbeitslos ist, wer keine Beschäftigung hat, aber arbeiten möchte und
+    kann und eine Stelle sucht. Die Arbeitslosenquote gibt den Anteil der
+    Arbeitslosen an allen Erwerbspersonen an. Nach ihrer Ursache werden
+    mehrere Arten unterschieden.
+  unterbegriffe:
+    - begriff: Friktionelle Arbeitslosigkeit
+      erklaerung: >
+        Kurzzeitige Arbeitslosigkeit beim Wechsel von einer Stelle zur
+        nächsten (auch Sucharbeitslosigkeit).
+    - begriff: Saisonale Arbeitslosigkeit
+      erklaerung: >
+        Arbeitslosigkeit, die mit der Jahreszeit schwankt, etwa im Bau
+        oder im Tourismus im Winter.
+    - begriff: Konjunkturelle Arbeitslosigkeit
+      erklaerung: >
+        Arbeitslosigkeit, die im Abschwung entsteht, weil Unternehmen
+        wegen geringerer Nachfrage weniger Arbeitskräfte brauchen.
+    - begriff: Strukturelle Arbeitslosigkeit
+      erklaerung: >
+        Dauerhafte Arbeitslosigkeit, weil sich die Wirtschaft verändert,
+        zum Beispiel durch neue Technik oder den Niedergang ganzer
+        Branchen, und die Qualifikationen der Arbeitslosen nicht mehr zu
+        den offenen Stellen passen.
+
+- begriff: Magisches Viereck
+  erklaerung: >
+    Das magische Viereck beschreibt die vier gesamtwirtschaftlichen Ziele,
+    die im Stabilitäts- und Wachstumsgesetz von 1967 festgelegt sind.
+    „Magisch“ heißt es, weil sich die Ziele nicht alle gleichzeitig
+    vollständig erreichen lassen, da sie teilweise miteinander in Konflikt
+    stehen. Oft wird es um soziale und ökologische Ziele zum
+    „magischen Sechseck“ erweitert.
+  unterbegriffe:
+    - begriff: Stabilität des Preisniveaus
+      erklaerung: >
+        Die Preise sollen möglichst stabil bleiben. Die Europäische
+        Zentralbank strebt eine Inflationsrate von 2 Prozent an.
+    - begriff: Hoher Beschäftigungsstand
+      erklaerung: >
+        Möglichst alle, die arbeiten wollen, sollen eine Arbeit finden.
+    - begriff: Außenwirtschaftliches Gleichgewicht
+      erklaerung: >
+        Exporte und Importe eines Landes sollen sich in etwa die Waage
+        halten.
+    - begriff: Stetiges und angemessenes Wirtschaftswachstum
+      erklaerung: >
+        Die Wirtschaft soll gleichmäßig und ohne starke Schwankungen
+        wachsen.
+
+- begriff: Markt
+  erklaerung: >
+    Ein Markt ist jeder Ort, an dem Angebot und Nachfrage
+    zusammentreffen. Das kann ein Wochenmarkt sein, aber auch eine
+    Online-Plattform oder der Arbeitsmarkt. Auf dem Markt bildet sich
+    der Preis.
+  unterbegriffe:
+    - begriff: Angebot
+      erklaerung: >
+        Die Menge eines Gutes, die Verkäufer zu einem bestimmten Preis
+        anbieten. Je höher der Preis, desto mehr wird in der Regel
+        angeboten.
+    - begriff: Nachfrage
+      erklaerung: >
+        Die Menge eines Gutes, die Käufer zu einem bestimmten Preis kaufen
+        wollen. Je höher der Preis, desto weniger wird in der Regel
+        nachgefragt.
+    - begriff: Gleichgewichtspreis
+      erklaerung: >
+        Der Preis, bei dem angebotene und nachgefragte Menge genau gleich
+        groß sind. Der Markt wird dann „geräumt“.
+
+- begriff: Soziale Marktwirtschaft
+  erklaerung: >
+    Die Soziale Marktwirtschaft ist die Wirtschaftsordnung der
+    Bundesrepublik Deutschland. Sie verbindet den freien Wettbewerb auf
+    Märkten mit sozialem Ausgleich durch den Staat. Der Staat setzt
+    Regeln, schützt den Wettbewerb und sichert die Menschen gegen Risiken
+    wie Krankheit, Alter und Arbeitslosigkeit ab.
+
+- begriff: Geldpolitik
+  erklaerung: >
+    Geldpolitik umfasst alle Maßnahmen einer Zentralbank, mit denen sie
+    die Geldmenge und die Zinsen steuert. Für die Länder mit dem Euro ist
+    die Europäische Zentralbank (EZB) zuständig. Ihr vorrangiges Ziel ist
+    ein stabiles Preisniveau.
+  unterbegriffe:
+    - begriff: Leitzins
+      erklaerung: >
+        Der Zinssatz, zu dem sich Geschäftsbanken Geld bei der Zentralbank
+        leihen können. Steigt er, werden Kredite teurer und die Nachfrage
+        sinkt, was die Inflation dämpft. Sinkt er, wird die Wirtschaft
+        angeregt.
+
+- begriff: Fiskalpolitik
+  erklaerung: >
+    Fiskalpolitik ist die Wirtschaftspolitik des Staates über seine
+    Einnahmen und Ausgaben, also über Steuern und staatliche Ausgaben.
+    Damit kann der Staat die Konjunktur beeinflussen.
+  unterbegriffe:
+    - begriff: Antizyklische Fiskalpolitik
+      erklaerung: >
+        Der Staat handelt gegen den Konjunkturverlauf: Im Abschwung erhöht
+        er seine Ausgaben oder senkt Steuern, um die Nachfrage zu stützen.
+        Im Boom spart er und dämpft so die Nachfrage. Die Idee geht auf
+        John Maynard Keynes zurück.
+
+- begriff: Staatsverschuldung
+  erklaerung: >
+    Staatsverschuldung ist die Summe aller Schulden, die Bund, Länder und
+    Gemeinden aufgenommen haben. In Deutschland begrenzt die
+    Schuldenbremse im Grundgesetz, wie viele neue Schulden jedes Jahr
+    gemacht werden dürfen.
+
+- begriff: Globalisierung
+  erklaerung: >
+    Globalisierung bezeichnet die zunehmende weltweite Verflechtung von
+    Wirtschaft, Politik, Kultur und Kommunikation. Wirtschaftlich zeigt
+    sie sich vor allem im wachsenden internationalen Handel, in weltweiten
+    Lieferketten und in Unternehmen, die in vielen Ländern tätig sind.
+
+# ── Soziale Ungleichheit ───────────────────────────────────
+
+- begriff: Soziale Ungleichheit
+  erklaerung: >
+    Soziale Ungleichheit liegt vor, wenn Menschen dauerhaft
+    unterschiedlich gute Zugänge zu begehrten Gütern und Chancen haben,
+    etwa zu Einkommen, Vermögen, Bildung, Gesundheit oder Macht. Sie
+    entsteht durch die Stellung in der Gesellschaft und nicht durch
+    Zufall oder persönliche Vorlieben.
+  unterbegriffe:
+    - begriff: Einkommensungleichheit
+      erklaerung: >
+        Unterschiede bei den laufenden Einnahmen, etwa aus Arbeit, Renten
+        oder Sozialleistungen.
+    - begriff: Vermögensungleichheit
+      erklaerung: >
+        Unterschiede beim Besitz, etwa von Immobilien, Ersparnissen oder
+        Unternehmensanteilen. In Deutschland sind Vermögen deutlich
+        ungleicher verteilt als Einkommen.
+    - begriff: Bildungsungleichheit
+      erklaerung: >
+        Unterschiede beim Bildungserfolg, die mit der sozialen Herkunft
+        zusammenhängen. Kinder aus Akademikerfamilien studieren zum
+        Beispiel deutlich häufiger als Kinder aus Nichtakademikerfamilien.
+
+- begriff: Gini-Koeffizient
+  erklaerung: >
+    Der Gini-Koeffizient ist ein Maß für die Ungleichheit einer
+    Verteilung, meist von Einkommen oder Vermögen. Er liegt zwischen 0
+    und 1: Bei 0 hätten alle genau gleich viel, bei 1 besäße eine
+    einzige Person alles. Je höher der Wert, desto ungleicher die
+    Verteilung.
+  unterbegriffe:
+    - begriff: Lorenzkurve
+      erklaerung: >
+        Eine Grafik, die zeigt, welcher Anteil der Bevölkerung welchen
+        Anteil am Gesamteinkommen oder -vermögen hat. Je stärker die Kurve
+        von der Diagonale (völlige Gleichverteilung) abweicht, desto
+        größer ist die Ungleichheit. Aus ihr wird der Gini-Koeffizient
+        berechnet.
+
+- begriff: Armut
+  erklaerung: >
+    Armut bedeutet, dass Menschen zu wenige Mittel haben, um ihre
+    Bedürfnisse zu decken oder am gesellschaftlichen Leben teilzunehmen.
+    Man unterscheidet zwei Formen.
+  unterbegriffe:
+    - begriff: Absolute Armut
+      erklaerung: >
+        Menschen können ihre Grundbedürfnisse wie Nahrung, Wasser,
+        Kleidung und Unterkunft nicht decken. Die Weltbank zieht die
+        Grenze bei einem sehr geringen Tageseinkommen.
+    - begriff: Relative Armut
+      erklaerung: >
+        Menschen haben deutlich weniger als der Durchschnitt der
+        Gesellschaft, in der sie leben, und können deshalb nur
+        eingeschränkt am normalen Leben teilnehmen. In Deutschland wird
+        Armut meist so gemessen.
+    - begriff: Armutsgefährdungsquote
+      erklaerung: >
+        Der Anteil der Menschen, deren Einkommen unter 60 Prozent des
+        mittleren Einkommens (Median) der Bevölkerung liegt. Diese Grenze
+        heißt Armutsgefährdungsschwelle.
+
+- begriff: Soziale Mobilität
+  erklaerung: >
+    Soziale Mobilität ist die Bewegung von Menschen zwischen sozialen
+    Positionen, etwa zwischen Berufen, Einkommensgruppen oder Schichten.
+    Eine hohe soziale Mobilität gilt als Zeichen einer offenen
+    Gesellschaft.
+  unterbegriffe:
+    - begriff: Vertikale Mobilität
+      erklaerung: >
+        Ein sozialer Auf- oder Abstieg, zum Beispiel vom Facharbeiter zur
+        Führungskraft.
+    - begriff: Horizontale Mobilität
+      erklaerung: >
+        Ein Wechsel der Position ohne Auf- oder Abstieg, etwa ein
+        Berufswechsel auf gleicher Ebene oder ein Umzug.
+    - begriff: Intergenerationale Mobilität
+      erklaerung: >
+        Der Vergleich der sozialen Stellung von Kindern mit der ihrer
+        Eltern. Sie zeigt, wie stark die Herkunft über den Lebensweg
+        entscheidet.
+
+- begriff: Schichtmodell
+  erklaerung: >
+    Ein Schichtmodell teilt die Gesellschaft in übereinanderliegende
+    Gruppen (Schichten) ein, deren Mitglieder eine ähnliche Lage bei
+    Einkommen, Bildung und Beruf haben, zum Beispiel Ober-, Mittel- und
+    Unterschicht. Bekannte Beispiele sind die Zwiebel von Karl Martin
+    Bolte und das Haus von Ralf Dahrendorf.
+  unterbegriffe:
+    - begriff: Soziale Milieus
+      erklaerung: >
+        Ein neueres Modell, das Menschen nicht nur nach ihrer sozialen
+        Lage, sondern auch nach Werten und Lebensstil gruppiert, etwa in
+        den Sinus-Milieus.
+
+- begriff: Chancengleichheit
+  erklaerung: >
+    Chancengleichheit bedeutet, dass alle Menschen unabhängig von Herkunft,
+    Geschlecht oder Einkommen der Eltern die gleichen Möglichkeiten haben
+    sollen, etwa beim Zugang zu Bildung und Berufen. Das Ergebnis darf
+    dabei unterschiedlich ausfallen, entscheidend sind faire
+    Startbedingungen.
+
+- begriff: Sozialstaat
+  erklaerung: >
+    Ein Sozialstaat sorgt für soziale Sicherheit und sozialen Ausgleich.
+    In Deutschland ist das Sozialstaatsprinzip in Artikel 20 des
+    Grundgesetzes festgeschrieben. Der Staat sichert Menschen gegen
+    Lebensrisiken ab und unterstützt Bedürftige.
+  unterbegriffe:
+    - begriff: Sozialversicherung
+      erklaerung: >
+        Pflichtversicherungen für Beschäftigte, finanziert vor allem aus
+        Beiträgen von Arbeitnehmern und Arbeitgebern. Dazu gehören
+        Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung.
+    - begriff: Solidaritätsprinzip
+      erklaerung: >
+        Grundsatz, nach dem die Gemeinschaft füreinander einsteht: Wer
+        mehr verdient, zahlt höhere Beiträge, die Leistungen richten sich
+        aber nach dem Bedarf.
+    - begriff: Subsidiaritätsprinzip
+      erklaerung: >
+        Grundsatz, nach dem zuerst der Einzelne und die kleinere
+        Gemeinschaft (etwa die Familie) Verantwortung tragen. Der Staat
+        hilft erst, wenn diese überfordert sind.
+
+- begriff: Umverteilung
+  erklaerung: >
+    Umverteilung bezeichnet staatliche Maßnahmen, die Einkommen oder
+    Vermögen von wohlhabenderen zu ärmeren Menschen verschieben, um
+    soziale Ungleichheit zu verringern.
+  unterbegriffe:
+    - begriff: Progressive Besteuerung
+      erklaerung: >
+        Der Steuersatz steigt mit dem Einkommen. Wer mehr verdient, zahlt
+        also nicht nur absolut, sondern auch prozentual mehr Steuern. Die
+        deutsche Einkommensteuer ist so aufgebaut.
+    - begriff: Transferleistungen
+      erklaerung: >
+        Zahlungen des Staates, für die keine direkte Gegenleistung
+        erbracht wird, zum Beispiel Kindergeld, Wohngeld oder die
+        Grundsicherung.
