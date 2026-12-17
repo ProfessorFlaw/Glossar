@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glossar</title>
+  <meta name="description" content="Fachbegriffe einfach erklärt.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="wrap kopf">
+    <a href="#/" class="logo">Glossar</a>
+    <p class="tagline">Fachbegriffe einfach erklärt</p>
+  </header>
+  <div class="leiste">
+    <div class="wrap">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        <input id="suche" type="search" placeholder="Begriff suchen …" autocomplete="off" aria-label="Begriff suchen">
+      </div>
+      <nav id="alphabet" class="alphabet" aria-label="Alphabet"></nav>
+    </div>
+  </div>
+  <main id="inhalt" class="wrap" aria-live="polite"></main>
+  <footer class="wrap site-footer"><span id="anzahl"></span></footer>
+  <script src="assets/js-yaml.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

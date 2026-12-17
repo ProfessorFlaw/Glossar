@@ -1,0 +1,43 @@
+# Glossar: alle Begriffe stehen in dieser Datei.
+#
+# Aufbau eines Eintrags:
+#   - begriff:      Name des Begriffs (Pflicht)
+#     erklaerung:   Erklärungstext (Pflicht)
+#     siehe_auch:   Liste verwandter Begriffe, die auf der Seite verlinkt werden (optional)
+#     unterbegriffe: Liste von Unterbegriffen mit eigenem begriff + erklaerung (optional)
+#
+# Die Reihenfolge in der Datei ist egal, die Website sortiert alphabetisch.
+
+- begriff: Konjunktur
+  erklaerung: >
+    Die Konjunktur beschreibt die Schwankungen der gesamtwirtschaftlichen
+    Aktivität eines Landes über die Zeit, gemessen vor allem an Produktion,
+    Beschäftigung und Nachfrage. Sie verläuft typischerweise in Zyklen, die
+    sich in vier Phasen gliedern lassen.
+  siehe_auch:
+    - Rezession
+  unterbegriffe:
+    - begriff: Aufschwung
+      erklaerung: >
+        Phase, in der Produktion, Nachfrage und Beschäftigung steigen.
+        Unternehmen investieren mehr, die Arbeitslosigkeit geht zurück.
+    - begriff: Boom
+      erklaerung: >
+        Höhepunkt des Konjunkturzyklus (auch Hochkonjunktur). Die Kapazitäten
+        sind stark ausgelastet, Löhne und Preise steigen oft deutlich.
+    - begriff: Abschwung
+      erklaerung: >
+        Phase, in der das Wachstum nachlässt. Nachfrage und Investitionen
+        sinken, die Arbeitslosigkeit beginnt zu steigen.
+    - begriff: Depression
+      erklaerung: >
+        Tiefpunkt des Konjunkturzyklus (auch Tiefphase). Die Wirtschaft
+        stagniert oder schrumpft über längere Zeit, die Arbeitslosigkeit ist hoch.
+
+- begriff: Rezession
+  erklaerung: >
+    Eine Rezession ist ein deutlicher Rückgang der Wirtschaftsleistung.
+    Als Faustregel gilt ein Land als in der Rezession, wenn das
+    Bruttoinlandsprodukt in zwei aufeinanderfolgenden Quartalen schrumpft.
+  siehe_auch:
+    - Konjunktur
