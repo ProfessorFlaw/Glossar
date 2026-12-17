@@ -173,12 +173,6 @@
     zeigeListe();
   });
 
-  document.getElementById("modus").addEventListener("click", () => {
-    const neu = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    document.documentElement.dataset.theme = neu;
-    localStorage.setItem("theme", neu);
-  });
-
   window.addEventListener("hashchange", route);
   laden();
 })();
