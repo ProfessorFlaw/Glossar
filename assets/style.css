@@ -17,7 +17,7 @@ a:hover { text-decoration: underline; }
 .kopf { padding-top: 48px; }
 .leiste { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); padding: 14px 0 10px; }
-.logo { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; color: var(--fg); }
+.logo { display: block; line-height: 1.2; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; color: var(--fg); }
 .logo:hover { text-decoration: none; }
 .tagline { margin: 0 0 8px; color: var(--muted); }
 
