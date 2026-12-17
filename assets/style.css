@@ -55,8 +55,6 @@ main.wrap { padding-top: 28px; padding-bottom: 40px; min-height: 50vh; }
 .karte h4 { margin: 0 0 4px; font-size: 1.05rem; }
 .karte p { margin: 0; color: var(--fg); }
 .karte.markiert { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips a { background: var(--accent-soft); padding: 4px 12px; border-radius: 999px; font-size: .92rem; }
 .leer { color: var(--muted); text-align: center; padding: 40px 0; }
 mark { background: var(--accent-soft); color: inherit; border-radius: 3px; }
 

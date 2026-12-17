@@ -3,7 +3,6 @@
 # Aufbau eines Eintrags:
 #   - begriff:      Name des Begriffs (Pflicht)
 #     erklaerung:   Erklärungstext (Pflicht)
-#     siehe_auch:   Liste verwandter Begriffe, die auf der Seite verlinkt werden (optional)
 #     unterbegriffe: Liste von Unterbegriffen mit eigenem begriff + erklaerung (optional)
 #
 # Die Reihenfolge in der Datei ist egal, die Website sortiert alphabetisch.
@@ -14,8 +13,6 @@
     Aktivität eines Landes über die Zeit, gemessen vor allem an Produktion,
     Beschäftigung und Nachfrage. Sie verläuft typischerweise in Zyklen, die
     sich in vier Phasen gliedern lassen.
-  siehe_auch:
-    - Rezession
   unterbegriffe:
     - begriff: Aufschwung
       erklaerung: >
@@ -39,5 +36,3 @@
     Eine Rezession ist ein deutlicher Rückgang der Wirtschaftsleistung.
     Als Faustregel gilt ein Land als in der Rezession, wenn das
     Bruttoinlandsprodukt in zwei aufeinanderfolgenden Quartalen schrumpft.
-  siehe_auch:
-    - Konjunktur

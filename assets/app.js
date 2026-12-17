@@ -34,7 +34,6 @@
         begriffe = daten.filter((e) => e && e.begriff).map((e) => ({
           begriff: String(e.begriff).trim(),
           erklaerung: String(e.erklaerung || "").trim(),
-          siehe_auch: e.siehe_auch || [],
           unterbegriffe: (e.unterbegriffe || []).filter((u) => u && u.begriff).map((u) => ({
             begriff: String(u.begriff).trim(),
             erklaerung: String(u.erklaerung || "").trim(),
@@ -131,11 +130,6 @@
   function zeigeBegriff(e, anker) {
     alphabetZeichnen(new Set(begriffe.map((x) => buchstabe(x.begriff))));
     document.title = e.begriff + " – Glossar";
-    const siehe = e.siehe_auch.map((name) => {
-      const ziel = nachSlug.get(slug(String(name)));
-      return ziel ? `<a href="#/${ziel.slug}">${esc(ziel.begriff)}</a>` : "";
-    }).filter(Boolean);
-
     inhalt.innerHTML = `
       <a class="zurueck" href="#/">← Alle Begriffe</a>
       <article class="eintrag">
@@ -143,7 +137,6 @@
         <div class="text">${absaetze(e.erklaerung)}</div>
         ${e.unterbegriffe.length ? `<h3>Unterbegriffe</h3><div class="unter">${e.unterbegriffe.map((u) =>
           `<section class="karte" id="u-${u.slug}"><h4>${esc(u.begriff)}</h4>${absaetze(u.erklaerung)}</section>`).join("")}</div>` : ""}
-        ${siehe.length ? `<h3>Siehe auch</h3><div class="chips">${siehe.join("")}</div>` : ""}
       </article>`;
 
     if (anker) {

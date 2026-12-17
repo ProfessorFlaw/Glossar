@@ -25,7 +25,6 @@ Die Reihenfolge in der Datei ist egal, die Website sortiert alphabetisch.
 | `begriff`       | ja      | Name des Begriffs |
 | `erklaerung`    | ja      | Erklärungstext. Eine Leerzeile erzeugt einen neuen Absatz. |
 | `unterbegriffe` | nein    | Liste von Unterbegriffen, jeweils mit `begriff` und `erklaerung`. Sie erscheinen in der Reihenfolge aus der Datei. |
-| `siehe_auch`    | nein    | Liste anderer Hauptbegriffe, die verlinkt werden. Der Name muss genau wie dort geschrieben sein. |
 
 Beispiel mit allen Feldern:
 
@@ -33,8 +32,6 @@ Beispiel mit allen Feldern:
 - begriff: Konjunktur
   erklaerung: >
     Schwankungen der gesamtwirtschaftlichen Aktivität.
-  siehe_auch:
-    - Rezession
   unterbegriffe:
     - begriff: Aufschwung
       erklaerung: >
