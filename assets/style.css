@@ -4,17 +4,23 @@
   --radius: 12px;
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0c0a09; --fg: #f5f5f4; --muted: #a8a29e; --line: #292524;
-          --card: #1c1917; --accent: #60a5fa; --accent-soft: #172554; }
-}
+:root[data-theme="dark"] { --bg: #0c0a09; --fg: #f5f5f4; --muted: #a8a29e; --line: #292524;
+  --card: #1c1917; --accent: #60a5fa; --accent-soft: #172554; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 
-.kopf { padding-top: 48px; }
+.kopf { padding-top: 48px; position: relative; padding-right: 64px; }
+.modus { position: absolute; right: 20px; top: 48px; width: 40px; height: 40px; display: grid; place-items: center;
+  background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 999px; cursor: pointer;
+  transition: border-color .15s; }
+.modus:hover { border-color: var(--accent); }
+.modus svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.modus .mond { display: none; }
+:root[data-theme="dark"] .modus .sonne { display: none; }
+:root[data-theme="dark"] .modus .mond { display: block; }
 .leiste { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); padding: 14px 0 10px; }
 .logo { display: block; line-height: 1.2; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; color: var(--fg); }
